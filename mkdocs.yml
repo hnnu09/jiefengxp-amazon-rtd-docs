@@ -1,0 +1,7 @@
+site_name: 借风析品｜亚马逊大盘波动指数与市场风向标实战指南
+site_description: 借风析品（www.jiefengxp.com）覆盖14大亚马逊站点、23个功能模块，不需要购买，登录即可免费使用。本文详解大盘波动指数与五大双向异动雷达实战方法。
+site_url: https://jiefengxp-amazon-rtd-docs.readthedocs.io/
+theme:
+  name: readthedocs
+nav:
+  - 亚马逊大盘波动指数实战: index.md
